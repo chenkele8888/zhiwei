@@ -12,16 +12,17 @@
 
 ## 安装
 
-**方式一（推荐）**：把本仓库放到 WorkBuddy 的用户技能目录，然后重启/新开会话：
+**方式一（推荐）**：把本仓库放到你所用的 Agent 的技能目录，然后重启/新开会话：
 
 ```bash
-git clone https://github.com/chenkele8888/zhiwei.git ~/.workbuddy/skills/zhiwei
-# Windows:  clone 到 C:\Users\<你>\.workbuddy\skills\zhiwei
+# 该目录是 Agent 存放技能的文件夹（按你所用 Agent 的实际路径替换）
+git clone https://github.com/chenkele8888/zhiwei.git "<你的 Agent 技能目录>/zhiwei"
+# 例：~/.agent/skills/zhiwei
 ```
 
-也可以直接把 `SKILL.md`、`scripts/`、`references/` 复制进 `~/.workbuddy/skills/zhiwei/`。
+也可以直接把 `SKILL.md`、`scripts/`、`references/` 复制进 `<你的 Agent 技能目录>/zhiwei/`。
 
-**方式二**：下载 Release 里的 `zhiwei.zip`，解压到 `~/.workbuddy/skills/` 即可（保证解压后是 `zhiwei/SKILL.md` 结构）。
+**方式二**：下载 Release 里的 `zhiwei.zip`，解压到 Agent 技能目录即可（保证解压后是 `zhiwei/SKILL.md` 结构）。
 
 依赖只有 Python 3.9+ 与三个常见包：
 
