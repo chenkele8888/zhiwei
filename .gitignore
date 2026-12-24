@@ -1,0 +1,17 @@
+# 本地凭据与运行产物 —— 绝不要提交
+cnki_cookie.txt
+cookie.txt
+*.cookie
+.env
+captcha/
+captcha_code.txt
+raw/
+__pycache__/
+*.pyc
+dist/
+*.zip
+
+# 抓取结果
+*.csv
+*.json
+!references/*.json
